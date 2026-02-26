@@ -1,0 +1,283 @@
+/* ===== Reset & Base ===== */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: #fafafa;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ===== Navigation ===== */
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #e8786f;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  font-size: 0.95rem;
+  color: #555;
+  padding: 0.25rem 0;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #e8786f;
+  border-bottom-color: #e8786f;
+}
+
+/* ===== Hero (Homepage) ===== */
+.hero {
+  text-align: center;
+  padding: 5rem 2rem 3rem;
+  background: linear-gradient(135deg, #fce4ec, #fff3e0);
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  color: #d35d53;
+  margin-bottom: 0.75rem;
+}
+
+.hero p {
+  font-size: 1.15rem;
+  color: #666;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* ===== Page Header (Subpages) ===== */
+.page-header {
+  text-align: center;
+  padding: 4rem 2rem 2rem;
+  background: linear-gradient(135deg, #fce4ec, #fff3e0);
+}
+
+.page-header h1 {
+  font-size: 2.25rem;
+  color: #d35d53;
+  margin-bottom: 0.5rem;
+}
+
+.page-header p {
+  font-size: 1.1rem;
+  color: #777;
+}
+
+/* ===== Cards (Homepage) ===== */
+.cards {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  padding: 3rem 2rem;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 2.5rem 2rem;
+  width: 280px;
+  text-align: center;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.card h2 {
+  font-size: 1.35rem;
+  color: #d35d53;
+  margin-bottom: 0.5rem;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #777;
+}
+
+/* ===== About (Homepage) ===== */
+.about {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 2rem 2rem 4rem;
+  text-align: center;
+}
+
+.about h2 {
+  font-size: 1.5rem;
+  color: #d35d53;
+  margin-bottom: 0.75rem;
+}
+
+.about p {
+  color: #666;
+}
+
+/* ===== Profile Section (Subpages) ===== */
+.profile {
+  display: flex;
+  gap: 2.5rem;
+  align-items: flex-start;
+  max-width: 800px;
+  margin: 3rem auto;
+  padding: 0 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.profile-placeholder {
+  width: 260px;
+  height: 260px;
+  background: #f0f0f0;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #999;
+  text-align: center;
+  padding: 1rem;
+  gap: 0.5rem;
+}
+
+.profile-placeholder small {
+  font-size: 0.8rem;
+}
+
+.profile-placeholder code {
+  background: #e0e0e0;
+  padding: 0.1rem 0.3rem;
+  border-radius: 3px;
+  font-size: 0.75rem;
+}
+
+.profile-details h2 {
+  font-size: 1.4rem;
+  color: #d35d53;
+  margin-bottom: 1rem;
+}
+
+.profile-details ul {
+  list-style: none;
+}
+
+.profile-details li {
+  padding: 0.4rem 0;
+  color: #555;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+/* ===== Timeline (Subpages) ===== */
+.timeline {
+  max-width: 640px;
+  margin: 3rem auto;
+  padding: 0 2rem 4rem;
+}
+
+.timeline h2 {
+  font-size: 1.5rem;
+  color: #d35d53;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.timeline-entry {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.timeline-date {
+  font-weight: 700;
+  color: #e8786f;
+  min-width: 80px;
+  font-size: 0.9rem;
+}
+
+.timeline-content h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.25rem;
+}
+
+.timeline-content p {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 2rem;
+  background: #fff;
+  color: #aaa;
+  font-size: 0.85rem;
+  border-top: 1px solid #eee;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 1.75rem;
+  }
+
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .profile {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+}
